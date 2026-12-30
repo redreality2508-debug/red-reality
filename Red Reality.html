@@ -1,0 +1,270 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Red Reality</title>
+<meta name="claude:search" content="Red Reality is a bilingual English and Hindi website about period awareness for girls and boys and about empowering women. It has pages for learning, activities, evidence, a blog the owner can post to, and contact details, in maroon and warm white.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Mukta:wght@400;600&display=swap">
+<style>
+/* layout: sticky header, one view per page, 2-column bands that stack on phones */
+:root{--bg:#fbf6f0;--card:#fff;--fg:#2c1a1d;--muted:#6f575a;--maroon:#7a1530;--on:#fff7f0;--tint:#f3e1dc;--line:#e4cfc9;--gold:#c98a2e;
+--head:'Baloo 2',system-ui,sans-serif;--body:'Mukta',system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1c1012;--card:#29171b;--fg:#f8ece6;--muted:#c4a9a8;--maroon:#e58296;--on:#2a0a12;--tint:#3a1f26;--line:#4a2b33;--gold:#e3ab55;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1c1012;--card:#29171b;--fg:#f8ece6;--muted:#c4a9a8;--maroon:#e58296;--on:#2a0a12;--tint:#3a1f26;--line:#4a2b33;--gold:#e3ab55;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--body)}
+[data-lang=en] .hi{display:none!important}[data-lang=hi] .en{display:none!important}
+h1,h2,h3{font-family:var(--head);line-height:1.2;margin:0 0 .5rem;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3.5rem);color:var(--maroon)}h2{font-size:1.7rem;margin-top:2.5rem}h3{font-size:1.2rem}
+p{margin:0 0 1rem;max-width:65ch}a{color:var(--maroon)}
+.wrap{max-width:1080px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--card);padding:8px;z-index:20}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+.bar{display:flex;gap:10px;align-items:center;padding-block:10px;flex-wrap:wrap}
+.logo{font:800 1.4rem var(--head);color:var(--maroon);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:4px;flex-wrap:wrap;order:3;width:100%}
+nav a{padding:4px 12px;border-radius:99px;text-decoration:none;color:var(--fg)}
+nav a[aria-current=page]{background:var(--maroon);color:var(--on)}
+#menu{display:none}
+input,textarea,select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;width:100%}
+.search{position:relative;width:210px}
+#results{position:absolute;right:0;top:110%;width:min(320px,88vw);background:var(--card);border:1px solid var(--line);border-radius:10px;max-height:60vh;overflow:auto}
+#results a,#results p{display:block;padding:8px 12px;margin:0;text-decoration:none;color:var(--fg)}#results a:hover{background:var(--tint)}
+button,.btn{font:600 1rem var(--body);border:2px solid var(--maroon);background:var(--maroon);color:var(--on);border-radius:99px;padding:7px 18px;cursor:pointer;text-decoration:none;display:inline-block}
+.ghost{background:transparent;color:var(--maroon)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+main{padding-block:2rem 3rem}section.page:focus{outline:none}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center}
+.hero>*{min-width:0}
+.ring{width:100%;max-width:340px;margin:auto;display:block}
+.ring circle{cursor:pointer;stroke-width:3}
+#phase{text-align:center;margin:8px auto;min-height:5em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0;overflow-wrap:anywhere}
+.card img{width:100%;border-radius:8px;margin-bottom:10px}
+.body{white-space:pre-wrap}.date{color:var(--muted);font-size:.9rem}
+.band{background:var(--tint);border-radius:18px;padding:22px;margin-top:2.5rem}.band h2{margin-top:0}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600}
+form.stack{display:grid;gap:10px;max-width:560px}
+label.check{display:flex;gap:8px;align-items:flex-start}label.check input{width:auto;margin-top:6px}
+footer{border-top:1px solid var(--line);padding-block:1.5rem;color:var(--muted)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}#menu{display:inline-block}nav{display:none;flex-direction:column}nav.open{display:flex}.search{width:100%;order:2}}
+@media(prefers-reduced-motion:no-preference){.ring{animation:in .8s ease}@keyframes in{from{transform:rotate(-30deg)}}}
+</style>
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="#home">● Red Reality</a>
+<button class="ghost" id="lang" type="button">हिंदी</button>
+<button class="ghost" id="menu" type="button" aria-expanded="false">☰ <span class="en">Menu</span><span class="hi">मेन्यू</span></button>
+<div class="search"><input id="q" type="search" aria-label="Search / खोजें" placeholder="Search"><div id="results" hidden></div></div>
+<nav id="nav" aria-label="Main">
+<a href="#home"><span class="en">Home</span><span class="hi">होम</span></a>
+<a href="#about"><span class="en">About</span><span class="hi">हमारे बारे में</span></a>
+<a href="#learn"><span class="en">Learn</span><span class="hi">जानें</span></a>
+<a href="#activities"><span class="en">Activities & Impact</span><span class="hi">गतिविधियाँ और असर</span></a>
+<a href="#evidence"><span class="en">Evidence</span><span class="hi">प्रमाण</span></a>
+<a href="#blog"><span class="en">Blog</span><span class="hi">ब्लॉग</span></a>
+<a href="#contact"><span class="en">Contact</span><span class="hi">संपर्क</span></a>
+</nav></div></header>
+
+<main class="wrap" id="main">
+<section class="page" id="p-home">
+<div class="hero"><div>
+<h1><span class="en">Periods are normal. The silence shouldn't be.</span><span class="hi">पीरियड सामान्य है। इस पर चुप्पी नहीं होनी चाहिए।</span></h1>
+<p><span class="en">Red Reality helps girls and boys understand periods, and stands for confident, empowered women.</span><span class="hi">रेड रियलिटी लड़कियों और लड़कों को पीरियड समझने में मदद करती है और आत्मविश्वासी, सशक्त महिलाओं के साथ खड़ी है।</span></p>
+<div class="row"><a class="btn" href="#learn"><span class="en">Learn about periods</span><span class="hi">पीरियड के बारे में जानें</span></a>
+<a class="btn ghost" href="https://www.instagram.com/red_.reality/" target="_blank" rel="noopener"><span class="en">Watch on Instagram</span><span class="hi">इंस्टाग्राम पर देखें</span></a>
+<a class="btn ghost" href="#contact"><span class="en">Join or invite us</span><span class="hi">जुड़ें या हमें बुलाएँ</span></a></div>
+</div><div>
+<svg class="ring" viewBox="0 0 300 300" role="group" aria-label="Example 28 day cycle"></svg>
+<p id="phase" aria-live="polite"></p>
+</div></div>
+<h2><span class="en">Recent activity</span><span class="hi">हाल की गतिविधि</span></h2>
+<div class="grid" data-list="recent"></div>
+</section>
+
+<section class="page" id="p-about" hidden>
+<h1><span class="en">About us</span><span class="hi">हमारे बारे में</span></h1>
+<h2><span class="en">Why we started</span><span class="hi">हमने शुरुआत क्यों की</span></h2>
+<p><span class="en">Many girls get their first period without knowing what is happening. Shame keeps them from asking, and boys are often told nothing at all. Red Reality wants to open that conversation at home and at school.</span><span class="hi">कई लड़कियों को पहला पीरियड आने पर पता ही नहीं होता कि क्या हो रहा है। शर्म के कारण वे पूछ नहीं पातीं, और लड़कों को अक्सर कुछ बताया ही नहीं जाता। रेड रियलिटी घर और स्कूल में यह बातचीत शुरू करना चाहती है।</span></p>
+<h2><span class="en">Our team</span><span class="hi">हमारी टीम</span></h2>
+<div class="grid"><div class="card"><h3>Sonakshi Singh</h3><span class="en">Founder</span><span class="hi">संस्थापक</span></div>
+<div class="card"><h3>Akshat Nagar</h3><span class="en">Co-founder</span><span class="hi">सह-संस्थापक</span></div></div>
+<h2><span class="en">Long-term goals</span><span class="hi">दीर्घकालिक लक्ष्य</span></h2>
+<ul><li><span class="en">Every girl knows what a period is before her first one.</span><span class="hi">हर लड़की पहले पीरियड से पहले जाने कि पीरियड क्या है।</span></li>
+<li><span class="en">Boys and men support instead of teasing.</span><span class="hi">लड़के और पुरुष मज़ाक उड़ाने के बजाय साथ दें।</span></li>
+<li><span class="en">Girls miss fewer school days because of shame or lack of supplies.</span><span class="hi">शर्म या सामान की कमी से लड़कियों का स्कूल कम छूटे।</span></li></ul>
+</section>
+
+<section class="page" id="p-learn" hidden>
+<h1><span class="en">Learn</span><span class="hi">जानें</span></h1>
+<p><span class="en">A period is monthly bleeding from the uterus. It is a healthy part of growing up. It usually lasts 2 to 7 days. In teenagers a cycle is often 21 to 45 days.</span><span class="hi">पीरियड गर्भाशय से हर महीने होने वाला रक्तस्राव है। यह बड़े होने का स्वस्थ हिस्सा है। यह आम तौर पर 2 से 7 दिन रहता है। किशोरियों में चक्र अक्सर 21 से 45 दिन का होता है।</span></p>
+<h2><span class="en">Myth or fact</span><span class="hi">मिथक या सच</span></h2>
+<details><summary><span class="en">Myth: Period blood is dirty.</span><span class="hi">मिथक: पीरियड का खून गंदा होता है।</span></summary><p><span class="en">Fact: It is blood and tissue from the lining of the uterus. It is not the body removing poison.</span><span class="hi">सच: यह खून और गर्भाशय की परत के ऊतक हैं। यह शरीर का ज़हर निकालना नहीं है।</span></p></details>
+<details><summary><span class="en">Myth: You shouldn't bathe or exercise.</span><span class="hi">मिथक: नहाना या व्यायाम नहीं करना चाहिए।</span></summary><p><span class="en">Fact: Bathing keeps you clean, and light exercise can ease cramps.</span><span class="hi">सच: नहाने से सफ़ाई रहती है और हल्का व्यायाम दर्द कम कर सकता है।</span></p></details>
+<details><summary><span class="en">Myth: Touching pickle will spoil it.</span><span class="hi">मिथक: अचार छूने से वह खराब हो जाता है।</span></summary><p><span class="en">Fact: A period has no effect on food.</span><span class="hi">सच: पीरियड का खाने पर कोई असर नहीं होता।</span></p></details>
+<h2><span class="en">Care</span><span class="hi">देखभाल</span></h2>
+<p><span class="en">Change a pad about every 4 to 6 hours. Wash hands before and after. Wrap used pads and put them in a bin. Wash reusable cloth well and dry it fully in sunlight.</span><span class="hi">पैड लगभग हर 4 से 6 घंटे में बदलें। पहले और बाद में हाथ धोएँ। इस्तेमाल किया पैड लपेटकर कूड़ेदान में डालें। दोबारा इस्तेमाल होने वाला कपड़ा अच्छे से धोकर धूप में पूरा सुखाएँ।</span></p>
+<p><span class="en"><b>See a doctor</b> if pain stops normal life, you soak a pad every 1 to 2 hours, bleeding lasts over 7 days, periods stop for 3 months, or there is no first period by age 15.</span><span class="hi"><b>डॉक्टर से मिलें</b> अगर दर्द से रोज़ के काम रुक जाएँ, हर 1 से 2 घंटे में पैड भर जाए, खून 7 दिन से ज़्यादा आए, 3 महीने पीरियड न आए, या 15 साल तक पहला पीरियड न आए।</span></p>
+<div class="band"><h2><span class="en">For boys and men</span><span class="hi">लड़कों और पुरुषों के लिए</span></h2><p><span class="en">Don't joke about stains. Quietly offer a jacket or help get a pad. Ask how she is, and listen. Talk about periods as normally as any other health topic.</span><span class="hi">दाग पर मज़ाक न करें। चुपचाप अपनी जैकेट दें या पैड लाने में मदद करें। उसका हाल पूछें और सुनें। पीरियड पर किसी भी दूसरी सेहत की बात की तरह सामान्य ढंग से बात करें।</span></p></div>
+</section>
+
+<section class="page" id="p-activities" hidden>
+<h1><span class="en">Activities & impact</span><span class="hi">गतिविधियाँ और असर</span></h1>
+<h2><span class="en">Our video themes</span><span class="hi">हमारे वीडियो विषय</span></h2>
+<div class="grid">
+<div class="card"><h3><span class="en">How a period happens</span><span class="hi">पीरियड कैसे होता है</span></h3></div>
+<div class="card"><h3><span class="en">A girl's period at school</span><span class="hi">स्कूल में पीरियड</span></h3></div>
+<div class="card"><h3><span class="en">Parents who refuse vs. explain</span><span class="hi">टालने वाले बनाम समझाने वाले माता-पिता</span></h3></div>
+<div class="card"><h3><span class="en">Myth vs. fact</span><span class="hi">मिथक बनाम सच</span></h3></div></div>
+<h2><span class="en">Timeline</span><span class="hi">समयरेखा</span></h2>
+<div class="grid" data-list="activity"></div>
+</section>
+
+<section class="page" id="p-evidence" hidden>
+<h1><span class="en">Evidence archive</span><span class="hi">प्रमाण संग्रह</span></h1>
+<p><span class="en">Plans, activity proof, outcome data and reflections. We publish photos of people only with their permission, and a parent's permission for children.</span><span class="hi">योजनाएँ, गतिविधि के प्रमाण, नतीजों के आँकड़े और अनुभव। लोगों की फ़ोटो केवल उनकी अनुमति से, और बच्चों की माता-पिता की अनुमति से ही डालते हैं।</span></p>
+<div class="grid" data-list="evidence"></div>
+</section>
+
+<section class="page" id="p-blog" hidden>
+<h1><span class="en">Blog</span><span class="hi">ब्लॉग</span></h1>
+<div id="admin" class="band" hidden style="margin:0 0 1.5rem">
+<h2><span class="en">Add a post</span><span class="hi">नई पोस्ट जोड़ें</span></h2>
+<form class="stack" id="post">
+<label>Section / भाग<select id="f-type"><option value="blog">Blog / ब्लॉग</option><option value="activity">Activity / गतिविधि</option><option value="evidence">Evidence / प्रमाण</option></select></label>
+<label>Date / तारीख<input id="f-date" type="date" required></label>
+<label>Title (English)<input id="f-ten" maxlength="150"></label><label>Text (English)<textarea id="f-ben" rows="5" maxlength="8000"></textarea></label>
+<label>शीर्षक (हिंदी)<input id="f-thi" maxlength="150"></label><label>लेख (हिंदी)<textarea id="f-bhi" rows="5" maxlength="8000"></textarea></label>
+<label>Link (https://) / लिंक<input id="f-link" type="url"></label>
+<label>Photo / फ़ोटो<input id="f-img" type="file" accept="image/png,image/jpeg,image/webp"></label>
+<div class="row"><button id="save">Publish / प्रकाशित करें</button><button type="button" class="ghost" id="cancel">Clear / साफ़ करें</button></div>
+<p id="pmsg" role="status"></p></form></div>
+<div class="grid" data-list="blog"></div>
+</section>
+
+<section class="page" id="p-contact" hidden>
+<h1><span class="en">Contact us</span><span class="hi">संपर्क करें</span></h1>
+<div class="grid">
+<div class="card"><h3>Email</h3><p>redreality2508@gmail.com</p><button type="button" class="ghost" id="copy">Copy / कॉपी</button></div>
+<div class="card"><h3>Instagram</h3><p><a href="https://www.instagram.com/red_.reality/" target="_blank" rel="noopener">@red_.reality</a></p></div></div>
+<h2><span class="en">Partners and thanks</span><span class="hi">सहयोगी और आभार</span></h2>
+<p><span class="en">Are you a school, teacher, NGO or health worker? We would love to work with you. Partners will be thanked here.</span><span class="hi">क्या आप स्कूल, शिक्षक, संस्था या स्वास्थ्यकर्मी हैं? हम आपके साथ काम करना चाहेंगे। सहयोगियों का आभार यहाँ लिखा जाएगा।</span></p>
+<div class="band"><h2><span class="en">Email updates</span><span class="hi">ईमेल अपडेट</span></h2>
+<form class="stack" id="news"><label>Email<input id="n-mail" type="email" required autocomplete="email"></label>
+<label class="check"><input type="checkbox" id="n-ok" required><span><span class="en">I agree that Red Reality may store my email to send updates.</span><span class="hi">मैं सहमत हूँ कि रेड रियलिटी अपडेट भेजने के लिए मेरा ईमेल रख सकती है।</span></span></label>
+<div><button><span class="en">Sign up</span><span class="hi">साइन अप करें</span></button></div><p id="nmsg" role="status"></p></form></div>
+</section>
+</main>
+<footer><div class="wrap"><p><span class="en">Red Reality. Information here is for awareness and does not replace a doctor's advice.</span><span class="hi">रेड रियलिटी। यह जानकारी जागरूकता के लिए है, डॉक्टर की सलाह का विकल्प नहीं।</span></p><a href="https://www.instagram.com/red_.reality/" target="_blank" rel="noopener">Instagram</a> · redreality2508@gmail.com</div></footer>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),root=document.documentElement;
+const t=(en,hi)=>root.dataset.lang==='hi'?hi:en;
+let lang='en';try{lang=localStorage.getItem('rr-lang')||'en'}catch(e){}
+let entries=[],db=null,assets=null,owner=false,editing=null,loaded=false,day=1;
+const pages=['home','about','learn','activities','evidence','blog','contact'];
+
+function route(){
+  let h=location.hash.slice(1);if(h==='main')return;if(!pages.includes(h))h='home';
+  pages.forEach(p=>$('#p-'+p).hidden=p!==h);
+  document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  $('#nav').classList.remove('open');$('#menu').setAttribute('aria-expanded',false);$('#results').hidden=true;scrollTo(0,0);
+}
+addEventListener('hashchange',route);
+$('#skip').onclick=e=>{e.preventDefault();const m=$('#main');m.tabIndex=-1;m.focus()};
+$('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#nav').classList.toggle('open'));
+
+function phase(d){
+  day=d;
+  const p=d<=5?t('Period: the lining of the uterus leaves the body.','पीरियड: गर्भाशय की परत शरीर से बाहर आती है।'):d<13?t('The lining builds up again.','परत फिर से बनती है।'):d<=15?t('Around ovulation: an ovary releases an egg.','ओव्यूलेशन के आसपास: अंडाशय से एक अंडा निकलता है।'):t('The lining stays thick. Without pregnancy, the next period follows.','परत मोटी रहती है। गर्भ न ठहरे तो अगला पीरियड आता है।');
+  $('#phase').textContent=t('Day ','दिन ')+d+'. '+p+' '+t('(Example cycle. Real cycles vary.)','(उदाहरण चक्र। असली चक्र अलग हो सकते हैं।)');
+  document.querySelectorAll('.ring circle').forEach((c,i)=>c.setAttribute('stroke',i+1===d?'var(--gold)':'transparent'));
+}
+const ring=$('.ring');
+for(let i=0;i<28;i++){
+  const a=i/28*2*Math.PI-Math.PI/2,c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+  Object.entries({cx:150+125*Math.cos(a),cy:150+125*Math.sin(a),r:i===13?14:11,fill:i<5?'var(--maroon)':i===13?'var(--gold)':'var(--tint)',tabindex:0,role:'button','aria-label':'Day '+(i+1)}).forEach(([k,v])=>c.setAttribute(k,v));
+  c.onclick=c.onfocus=()=>phase(i+1);ring.append(c);
+}
+ring.insertAdjacentHTML('beforeend','<text x="150" y="150" text-anchor="middle" style="font:800 46px var(--head);fill:var(--maroon)">28</text><text x="150" y="178" text-anchor="middle" style="font:16px var(--body);fill:var(--muted)">days / दिन</text>');
+
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+const title=x=>t(x.titleEn||x.titleHi,x.titleHi||x.titleEn);
+const body=x=>t(x.bodyEn||x.bodyHi,x.bodyHi||x.bodyEn);
+function card(x,manage){
+  const c=el('article','','card');
+  if(x.image&&/^[\w-]+$/.test(x.image)){const i=el('img');i.src='/_blob/'+x.image;i.alt=title(x);c.append(i)}
+  c.append(el('div',x.date,'date'),el('h3',title(x)),el('p',body(x),'body'));
+  if(/^https:\/\//.test(x.link||'')){const a=el('a',t('Open link','लिंक खोलें'));a.href=x.link;a.target='_blank';a.rel='noopener';c.append(a)}
+  if(owner&&manage){
+    const r=el('div','','row'),e=el('button','Edit','ghost'),d=el('button','Delete','ghost');
+    e.onclick=()=>{editing=x;for(const[k,v]of Object.entries({type:x.type,date:x.date,ten:x.titleEn,ben:x.bodyEn,thi:x.titleHi,bhi:x.bodyHi,link:x.link}))$('#f-'+k).value=v||'';location.hash='blog';$('#admin').scrollIntoView()};
+    d.onclick=async()=>{if(d.textContent==='Delete'){d.textContent='Tap again to delete';return}try{await db.doc('entries/'+x.id).delete()}catch(err){d.textContent='Could not delete'}};
+    r.append(e,d);c.append(r);
+  }
+  return c;
+}
+function render(){
+  document.querySelectorAll('[data-list]').forEach(box=>{
+    const k=box.dataset.list,list=entries.filter(x=>k==='recent'||x.type===k).slice(0,k==='recent'?3:200);
+    box.replaceChildren(...list.map(x=>card(x,k!=='recent')));
+    if(!list.length)box.append(el('p',loaded?t('Nothing posted here yet. New updates will appear here.','अभी यहाँ कुछ नहीं डाला गया है। नए अपडेट यहाँ दिखेंगे।'):t('Posts will appear here.','पोस्ट यहाँ दिखेंगी।'),'date'));
+  });
+}
+function setLang(l){
+  root.dataset.lang=l;root.lang=l;try{localStorage.setItem('rr-lang',l)}catch(e){}
+  $('#lang').textContent=l==='en'?'हिंदी':'English';$('#q').placeholder=t('Search','खोजें');
+  phase(day);render();search();
+}
+$('#lang').onclick=()=>setLang(root.dataset.lang==='en'?'hi':'en');
+function search(){
+  const q=$('#q').value.trim().toLowerCase(),out=$('#results');out.hidden=!q;if(!q)return;out.replaceChildren();
+  const add=(page,label)=>{const a=el('a',label);a.href='#'+page;a.onclick=()=>{out.hidden=true;$('#q').value=''};out.append(a)};
+  pages.forEach(p=>{const s=$('#p-'+p);const own=[...s.querySelectorAll('h1,h2,h3,p,li,summary')].filter(n=>!n.closest('[data-list],#admin,#phase')&&n.id!=='phase');
+    const hit=own.find(n=>n.textContent.toLowerCase().includes(q));
+    if(hit){const v=hit.querySelector('.'+root.dataset.lang)||hit;add(p,v.textContent.slice(0,70))}});
+  entries.filter(x=>[x.titleEn,x.titleHi,x.bodyEn,x.bodyHi].join(' ').toLowerCase().includes(q)).slice(0,8).forEach(x=>add(x.type==='activity'?'activities':x.type,title(x)));
+  if(!out.children.length)out.append(el('p',t('No results. Try another word.','कुछ नहीं मिला। दूसरा शब्द आज़माएँ।')));
+}
+$('#q').oninput=search;
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText('redreality2508@gmail.com');$('#copy').textContent='Copied ✓'}catch(e){$('#copy').textContent='Select the email above to copy'}};
+
+const reset=()=>{editing=null;$('#post').reset();$('#f-date').value=new Date().toLocaleDateString('en-CA')};
+$('#cancel').onclick=reset;
+$('#post').onsubmit=async e=>{
+  e.preventDefault();const v=k=>$('#f-'+k).value.trim(),msg=$('#pmsg');
+  if(!v('ten')&&!v('thi')){msg.textContent='Add a title in English or Hindi.';return}
+  if(v('link')&&!v('link').startsWith('https://')){msg.textContent='The link must start with https://';return}
+  $('#save').disabled=true;msg.textContent='Saving…';
+  try{
+    let image=editing?.image||'';const f=$('#f-img').files[0];
+    if(f){if(!assets)throw 0;image=(await assets.upload(f)).id}
+    const id=editing?.id||'e'+Date.now();
+    await db.doc('entries/'+id).set({type:v('type'),date:v('date'),titleEn:v('ten'),bodyEn:v('ben'),titleHi:v('thi'),bodyHi:v('bhi'),link:v('link'),image});
+    reset();msg.textContent='Published.';
+  }catch(err){msg.textContent='Could not save. Your text is still here, so please try again.'}
+  $('#save').disabled=false;
+};
+$('#news').onsubmit=async e=>{
+  e.preventDefault();const msg=$('#nmsg');
+  try{const u=await window.claude.use('user'),id=await u.id();
+    await db.doc('subscribers/'+id).set({email:$('#n-mail').value.trim(),at:new Date().toISOString(),consent:true});
+    msg.textContent=t('You are signed up.','आप साइन अप हो गए हैं।');$('#news').reset();
+  }catch(err){msg.textContent=t('Could not sign up here. Please email us instead.','यहाँ साइन अप नहीं हो सका। कृपया हमें ईमेल करें।')}
+};
+
+reset();setLang(lang);route();
+(async()=>{
+  if(!window.claude?.use)return;
+  db=await claude.use('db');if(!db)return;
+  assets=await claude.use('assets');
+  const user=await claude.use('user');
+  owner=(await user?.isOwner())??false;$('#admin').hidden=!owner;render();
+  db.collection('entries').onSnapshot(s=>{entries=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>String(b.date).localeCompare(String(a.date)));loaded=true;render()},()=>{});
+})();
+})();
+</script>
+
+</body></html>
